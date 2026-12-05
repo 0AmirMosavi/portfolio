@@ -1,0 +1,412 @@
+
+/*======================== style To main - banner sit======================== */
+.amir-banner-container {
+  display: flex;
+  align-items: center;
+  width: 80%;
+  margin: 0 auto;
+  gap: 4rem;
+  justify-content: space-between;
+  padding: 4rem;
+  height: 100dvh;
+}
+
+/**********=== left *********===*/
+.amir-banner-container .left-section {
+  color: #ffffff;
+}
+.amir-banner-container .left-section .banner-title {
+  font-size: 2.4rem;
+}
+.amir-banner-container .left-section .banner-title .banner-title-hilight {
+  color: #c778dd;
+}
+.amir-banner-container .left-section .banner-text {
+  margin: 2rem 0;
+  color: #abb2bf;
+  font-size: 1.2rem;
+}
+.amir-banner-container .left-section .bannerlink {
+  border: 1px solid #c778dd;
+  padding: 8px 12px;
+  background-color: #282c33;
+  font-size: 16px;
+  color: white;
+  transition: all 0.3s;
+}
+.amir-banner-container .left-section .bannerlink:hover {
+  background-color: rgb(199, 120, 221, 0.2);
+}
+/**********=== right*********=== */
+.amir-banner-container .right-section {
+  position: relative;
+}
+.amir-banner-container .right-section .image-amir {
+  width: 100%;
+}
+.amir-banner-container .right-section .banner-job {
+  padding: 5px 30px;
+  text-align: center;
+  top: -20px;
+  background-color: #282c33;
+  border: 1px solid #abb2bf;
+  color: white;
+}
+.amir-banner-container .right-section .banner-job .banner-job-span {
+  color: #abb2bf;
+}
+.amir-banner-container .right-section .banner-speip {
+  position: absolute;
+  top: 237px;
+  right: -32px;
+  z-index: -1;
+}
+/* ======================slogan section====================== */
+.slogan-container {
+  text-align: center;
+}
+
+/* box */
+.slogan-container .slogan-box {
+  border: 1px solid #abb2bf;
+  display: inline-block;
+  padding: 1.5rem 2rem;
+  position: relative;
+}
+.slogan-container .slogan-box .quote {
+  position: absolute;
+  width: 35px;
+}
+.slogan-container .slogan-box .quote.left-quote {
+  top: -20px;
+  left: 10px;
+}
+.slogan-container .slogan-box .quote.right-quote {
+  bottom: -10px;
+  right: 10px;
+  transform: rotate(180deg);
+}
+/*      *************start project  section************* */
+.projects-container {
+  width: 70%;
+  margin: 0 auto;
+  margin-top: 7rem;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+/* ===========project-shape=========== */
+.projects-container .project-shape {
+  position: absolute;
+  right: 0;
+  left: -25.5%;
+  top: 50;
+}
+.projects-container .title-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.projects-container .title-box .project-view-all {
+  transition: all 0.4s;
+  color: white;
+}
+.projects-container .title-box .title::after {
+  width: 400px;
+}
+.projects-container .title-box .project-view-all:hover {
+  color: #c778dd;
+}
+/*  -============= projects lis-============= */
+.projects-list {
+  display: flex;
+  width: 70%;
+  margin: 0 auto;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 7rem;
+}
+.projects-list .projects-card {
+  border: 1px solid #abb2bf;
+}
+.projects-list .projects-card .project-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  object-fit: cover;
+}
+
+.projects-list .projects-card .project-Technology {
+  border-block: 1px solid #abb2bf;
+  color: #abb2bf;
+  padding: 0.5rem;
+}
+.projects-list .projects-card .project-info-box {
+  padding: 1rem;
+}
+.projects-list .projects-card .project-info-box .project-text {
+  margin: 1rem 0;
+  color: #abb2bf;
+}
+.projects-list .projects-card .project-info-box .progect-action {
+  display: flex;
+  gap: 1rem;
+}
+.projects-list .projects-card .project-info-box .progect-action .project-link {
+  padding: 0.3rem 1rem;
+  border: 1px solid #abb2bf;
+  color: #abb2bf;
+  transition: all 0.3s;
+}
+.projects-list
+  .projects-card
+  .project-info-box
+  .progect-action
+  .project-link:hover {
+  background-color: #abb2bf46;
+}
+
+.projects-list .projects-card .project-info-box .progect-action .project-Live {
+  color: white;
+  border: 1px solid #c778dd;
+}
+.projects-list
+  .projects-card
+  .project-info-box
+  .progect-action
+  .project-Live:hover {
+  background-color: #c778dd48;
+}
+/* ***************style skills*************** */
+
+/* =============== skills =============== */
+.skills-container {
+  width: 70%;
+  margin: 0 auto;
+  margin-bottom: 3rem;
+}
+
+/* =============== skills =============== */
+.skills-container {
+  width: 70%;
+  margin: 0 auto;
+  margin-bottom: 3rem;
+}
+
+.skills-list-wrapper {
+  display: flex;
+  gap: 1rem;
+  width: 70%;
+  margin: 0 auto;
+  margin-bottom: 8rem;
+  align-items: flex-start; /* ستون‌ها از بالا شروع بشن */
+}
+
+.skills-list-wrapper .skills-column {
+  flex: 1; /* سه ستون هم‌عرض */
+  min-width: 0; /* جلوی بیرون‌زدن رو می‌گیره */
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.skills-list-wrapper .skills-column .skills-box {
+  border: 1px solid #abb2bf;
+  /* max-width حذف شد: کادر کل عرض ستون رو می‌گیره */
+}
+
+.skills-list-wrapper .skills-column .skills-box .box-header {
+  border-bottom: 1px solid #abb2bf;
+  padding: 0.5rem;
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.skills-list-wrapper .skills-column .skills-box .box-conntect {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.8rem; /* اول فاصله ردیف‌ها، بعد فاصله ستون‌ها */
+  padding: 0.5rem;
+  color: #abb2bf;
+  font-size: 0.85rem;
+}
+/* =================style about me================= */
+.about-container {
+  width: 70%;
+  margin: 0 auto;
+}
+.about-container .title-box .title::after {
+  width: 300px;
+  transform: translateY(1px);
+}
+
+.about-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 3rem;
+  width: 70%;
+  margin: 0 auto;
+  position: relative;
+}
+/*================= style to shape================= */
+
+.about-wrapper .about-shape {
+  width: 150px;
+  height: 150px;
+  border: 1px  solid #ffffff;
+  position: absolute;
+bottom: 80px;
+  right: -26%;
+}
+.about-wrapper .right-section {
+  width: 55%;
+}
+
+.about-wrapper .right-section .aboout-text-me {
+  color: #abb2bf;
+  line-height: 26px;
+}
+
+.about-wrapper .right-section .parageraph-about-me {
+  color: #abb2bf;
+  line-height: 30px;
+  margin-top: 10px;
+}
+
+.about-wrapper .right-section .about-link {
+  padding: 8px 12px;
+  display: inline-block;
+  margin-top: 1rem;
+  border: 1px solid #c778dd;
+  transition: all 0.3s;
+}
+
+.about-wrapper .right-section .about-link:hover {
+  background-color: rgba(199, 120, 221, 0.21);
+}
+
+.about-wrapper .left-section {
+  width: 35%;
+  text-align: right;
+  position: relative;
+  margin-top: -198px;
+}
+
+.about-wrapper .left-section .image-about-me {
+  height: 500px;
+  object-fit: contain;
+  width: 100%;
+  border-bottom: 1px solid #c778dd;
+}
+.about-wrapper .left-section {
+  position: relative;
+}
+
+.about-wrapper .left-section .about-second-shape {
+  left: 69px;
+  top: 124px;
+  position: absolute;
+}
+/* contact shape */
+.contact .shape-image{
+position: absolute;
+left: -25%;
+bottom: 100px;
+
+}
+.contact {
+  position: relative;
+  width: 70%;
+  margin: 7rem auto;
+}
+.contact .title-box .title::after {
+  width: 200px;
+}
+/* ============contact============ */
+.contact-wrapper {
+  display: flex;
+}
+.contact-wrapper .contact-section {
+  width: 50%;
+}
+.contact-wrapper .left-section .contact-paragraph-p {
+  margin-bottom: 2rem;
+  color: #abb2bf;
+}
+
+.contact-wrapper .left-section .contact-paragraph-p .title-small {
+  color: #c778dd;
+  font-weight: 600;
+}
+.contact-wrapper .right-section {
+  text-align: right;
+  align-self: flex-end;
+}
+.contact-wrapper .right-section .message-box {
+  border: 1px solid #abb2bf;
+  display: inline-block;
+  padding: 1rem;
+  width: 250px;
+  text-align: left;
+}
+.contact-wrapper .right-section .message-box .message-header-title {
+  margin-bottom: 1rem;
+}
+.contact-wrapper .right-section .message-box .social-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+.contact-wrapper .right-section .message-box .social-list a {
+  color: #abb2bf;
+  transition: all 0.3s;
+}
+.contact-wrapper .right-section .message-box .social-list a:hover {
+  color: white;
+}
+/* footer */
+.main-footer {
+  width: 70%;
+  margin: 0 auto;
+  padding: 0.7rem;
+}
+
+.main-footer .logo-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 1rem;
+}
+
+.main-footer .footer-logo {
+  width: 40px;
+}
+
+.main-footer .footer-name {
+  font-size: 1rem;
+}
+
+.main-footer .text-footer-Slogan {
+  color: #abb2bf;
+  margin-bottom: 1rem;
+}
+
+.main-footer .text-copy-right {
+  text-align: center;
+  color: #abb2bf;
+  margin-top: 3rem;
+}
+
+.main-footer .footer-linkedin {
+  color: #ffffff;
+  transition: all 0.3s;
+}
+
+.main-footer .footer-linkedin:hover {
+  color: #abb2bf;
+}

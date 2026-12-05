@@ -1,0 +1,131 @@
+/* ================= CONTACT SECTION ================= */
+
+.container {
+  width: 70%;
+  margin: 0 auto;
+  margin-top: 7rem;
+}
+
+/* ================= SECTION TITLE ================= */
+
+.section-title {
+  width: 70%;
+  margin: 0 auto;
+  padding-top: 4rem;
+}
+
+.section-title h1 {
+  font-size: 2rem;
+}
+
+.section-title h1 span {
+  color: #c778dd;
+}
+
+.section-title p {
+  color: #abb2bf;
+  margin-top: 0.5rem;
+}
+
+
+/* ================= CONTACT CONTENT ================= */
+
+.contact-section {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+/* Contact Description */
+
+.contact-description {
+  width: 45%;
+}
+
+.contact-description p {
+  color: #abb2bf;
+  font-size: 0.95rem;
+  line-height: 1.9;
+}
+
+
+/* ================= CONTACT CARDS ================= */
+
+.contact-cards {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+/* Contact Card */
+
+.contact-card {
+  border: 1px solid #abb2bf;
+  padding: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.contact-card h3 {
+  font-size: 0.95rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid #abb2bf;
+}
+
+.contact-card a {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #abb2bf;
+  font-size: 0.8rem;
+  transition: 0.3s;
+}
+
+.contact-card a:hover {
+  color: #c778dd;
+}
+
+.contact-card i {
+  font-size: 1rem;
+}
+
+
+/* ================= ALL MEDIA ================= */
+
+.all-media {
+  width: 70%;
+  margin: 4rem auto;
+}
+
+.all-media h2 {
+  font-size: 1.7rem;
+  margin-bottom: 1.5rem;
+}
+
+.all-media h2 span {
+  color: #c778dd;
+}
+
+/* Media Links */
+
+.media-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.media-links a {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #abb2bf;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.media-links a:hover {
+  color: #c778dd;
+}

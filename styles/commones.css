@@ -1,0 +1,143 @@
+
+
+/* ===============header style=============== */
+.header {
+  padding: 30px 15%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  background-color: #282c33;
+  z-index: 999;
+  width: 100%;
+  top: 0;
+}
+.header .logo-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/***************** navbar list **************** */
+.header .nav-list {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.header .nav-list .nav-link {
+  color: #abb2bf;
+  padding: 0 0.5rem;
+  transition: all 0.3s;
+}
+/* hover affect */
+.header .nav-list .nav-link:hover {
+  color: white;
+}
+/****** active link***** Home*******/
+.header .nav-list .nav-link.active {
+  color: white;
+}
+.header .nav-list .nav-link .sharp-sign {
+  color: #c778dd;
+}
+/* fixd line */
+.fixd-socials {
+  position: fixed;
+  z-index: 1000;
+  left: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  top: 0;
+}
+.fixd-socials .sosocial-line {
+  width: 1px;
+  height: 150px;
+  background: #abb2bf;
+  margin-bottom: 10px;
+}
+.fixd-socials .sosocial-link {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.fixd-socials .sosocial-link a {
+  transition: all 0.3s;
+  font-size: 1.3rem;
+  color: white;
+}
+.fixd-socials .sosocial-link a:hover {
+  color: #abb2bf;
+}
+/* استایل‌های مشترک */
+.title-box {
+ 
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 2rem;
+  font-weight: 400;
+  color: white;
+}
+
+.title .title-hilight {
+  color: #c778dd;
+}
+
+.title::after {
+  content: "";
+  width: 400px;
+  height: 1px;
+  background-color: #c778dd;
+}
+/* footer */
+
+.main-footer {
+  width: 70%;
+  margin: 0 auto;
+  padding: 0.7rem;
+}
+
+.main-footer .logo-wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 1rem;
+
+}
+
+.main-footer .footer-logo {
+  width: 40px;
+}
+
+.main-footer .footer-name {
+  font-size: 1rem;
+}
+
+.main-footer .text-footer-Slogan {
+  color: #abb2bf;
+  margin-bottom: 1rem;
+}
+
+.main-footer .text-copy-right {
+  text-align: center;
+  color: #abb2bf;
+  margin-top: 3rem;
+}
+
+.main-footer .footer-linkedin {
+  color: #ffffff;
+  transition: all 0.3s;
+}
+
+.main-footer .footer-linkedin:hover {
+  color: #abb2bf;
+}

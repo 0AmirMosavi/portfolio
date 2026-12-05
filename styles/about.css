@@ -1,0 +1,202 @@
+/* ================= ABOUT SECTION ================= */
+
+.about-section {
+  width: 70%;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+}
+
+/* ================= ABOUT CONTENT ================= */
+
+.about-content {
+  width: 55%;
+}
+
+/* ================= SECTION TITLE ================= */
+
+/* ================= SECTION TITLE ================= */
+
+.section-title {
+  width: 70%;
+  margin: 0 auto;
+  padding-top: 7rem;
+}
+
+.section-title h1 {
+  font-size: 2rem;
+}
+
+.section-title h1 span {
+  color: #c778dd;
+}
+
+.section-title p {
+  color: #abb2bf;
+  margin-top: 0.5rem;
+}
+/* About Text */
+.about-text {
+  color: #abb2bf;
+  font-size: 0.95rem;
+  line-height: 1.9;
+}
+
+.about-text .title-me {
+  font-size: 3rem;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 1.2rem;
+}
+.about-text .title-me span {
+  color: #c778dd;
+  font-weight: 700;
+}
+
+/* ================= ABOUT IMAGE ================= */
+
+.about-image {
+  width: 35%;
+  position: relative;
+}
+
+.about-image img {
+  width: 100%;
+  display: block;
+  position: relative;
+  z-index: 1;
+  object-fit: cover;
+}
+
+/* Image Decoration */
+.image-decoration {
+  position: absolute;
+  width: 80%;
+  height: 80%;
+  right: -1rem;
+  z-index: -1;
+  bottom: -1rem;
+  border: 1px solid #c778dd;
+}
+
+/* Image Caption */
+.image-caption {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.7rem;
+  margin-top: 1rem;
+  color: #abb2bf;
+  border: 1px solid #abb2bf;
+  font-size: 0.8rem;
+  position: relative;
+  z-index: 2;
+  background-color: #282c33;
+}
+
+.image-caption span {
+  width: 0.7rem;
+  height: 0.7rem;
+  background-color: #c778dd;
+}
+
+/* ================= SKILLS SECTION ================= */
+
+.skills-section {
+  width: 70%;
+  margin: 7rem auto 0;
+}
+
+/* Section Heading */
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.section-heading h2 {
+  font-size: 1.7rem;
+  white-space: nowrap;
+}
+
+.section-heading h2 span {
+  color: #c778dd;
+}
+
+.heading-line {
+  width: 35%;
+  height: 1px;
+  background-color: #c778dd;
+}
+
+/* Skills Wrapper */
+.skills-wrapper {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Skill Box */
+.skill-box {
+  width: 11rem;
+  border: 1px solid #abb2bf;
+}
+
+/* Skill Title */
+.skill-box h3 {
+  font-size: 1rem;
+  padding: 0.7rem;
+  border-bottom: 1px solid #abb2bf;
+}
+
+/* Skill Items */
+.skill-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.7rem;
+}
+
+.skill-items span {
+  color: #abb2bf;
+  font-size: 0.8rem;
+}
+/* ================= FUN FACTS SECTION ================= */
+
+.facts-section {
+  width: 70%;
+  margin: 7rem auto 0;
+  position: relative;
+  padding-bottom: 5rem;
+}
+
+/* Facts Wrapper */
+.facts-wrapper {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+/* Facts Items */
+.facts-wrapper span {
+  padding: 0.7rem 1rem;
+  border: 1px solid #abb2bf;
+  color: #abb2bf;
+  font-size: 0.9rem;
+}
+
+/* Facts Decoration */
+.facts-decoration {
+  width: 4rem;
+  height: 4rem;
+  border: 1px solid #c778dd;
+  position: absolute;
+  right: 2rem;
+  bottom: 1rem;
+}

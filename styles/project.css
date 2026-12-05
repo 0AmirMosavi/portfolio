@@ -1,0 +1,236 @@
+/* =========== projects list =========== */
+.ttitle-box {
+  width: 70%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  margin-top: 10rem;
+}
+.ttitle-box .project-view-all {
+  color: white;
+  transition: all 0.3s;
+}
+.ttitle-box .project-view-all:hover {
+  color: #c778dd;
+}
+.ttitle-box .box span {
+  color: #abb2bf;
+}
+
+.box .ttitle {
+  display: flex;
+
+  align-items: center;
+  gap: 1rem;
+  font-size: 2rem;
+  font-weight: 400;
+  color: white;
+}
+
+.box .ttitle span {
+  color: #abb2bf;
+  font-size: 1rem;
+}
+.ttitle-box .box .ttitle .ttitle-hilightt {
+  color: #c778dd;
+  font-size: 3rem;
+}
+
+.projects-list {
+  display: flex;
+  flex-wrap: wrap;
+  width: 70%;
+  margin: 0 auto;
+  gap: 1rem;
+  margin-bottom: 5rem;
+  position: relative;
+}
+
+/* Decorative Shape */
+.projects-list .image-position {
+  position: absolute;
+  top: 7%;
+  right: 113%;
+  transform: translateY(-50%);
+  z-index: 0;
+}
+
+.projects-list .image-position img {
+  display: block;
+}
+.projects-list .img-position-two {
+  position: absolute;
+  top: 7%;
+  left: 116%;
+  transform: translateY(-50%);
+  z-index: 0;
+}
+
+.projects-list .projects-card {
+  flex: 0 0 calc(50% - 0.5rem);
+  box-sizing: border-box;
+  border: 1px solid #abb2bf;
+}
+
+.projects-list .projects-card .project-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.projects-list .projects-card .project-Technology {
+  border-block: 1px solid #abb2bf;
+  color: #abb2bf;
+  padding: 0.5rem;
+}
+
+.projects-list .projects-card .project-info-box {
+  padding: 1rem;
+}
+
+.projects-list .projects-card .project-info-box .project-text {
+  margin: 1rem 0;
+  color: #abb2bf;
+}
+
+.projects-list .projects-card .project-info-box .progect-action {
+  display: flex;
+  gap: 1rem;
+}
+
+.projects-list .projects-card .project-info-box .progect-action .project-link {
+  padding: 0.3rem 1rem;
+  border: 1px solid #abb2bf;
+  color: #abb2bf;
+  transition: all 0.3s;
+}
+
+.projects-list
+  .projects-card
+  .project-info-box
+  .progect-action
+  .project-link:hover {
+  background-color: #abb2bf46;
+}
+
+.projects-list .projects-card .project-info-box .progect-action .project-Live {
+  color: white;
+  border: 1px solid #c778dd;
+}
+
+.projects-list
+  .projects-card
+  .project-info-box
+  .progect-action
+  .project-Live:hover {
+  background-color: #c778dd48;
+}
+/* Small Projects Section */
+/* Projects Section */
+.small-projects {
+  height: 100dvh;
+  width: 70%;
+  margin: 0 auto;
+  padding: 3rem 0;
+  color: #abb2bf;
+  margin-bottom: 10rem;
+  position: relative;
+}
+
+.small-projects .img-small-projects {
+  position: absolute;
+  transform: translateY(-50%);
+  z-index: 0;
+  right: 116%;
+  top: 7%;
+}
+.small-projects .img-small-projects-two {
+  position: absolute;
+  transform: translateY(-50%);
+  z-index: 0;
+  left: 116%;
+  top: 28%;
+}
+.small-projects .img-small-projects-three {
+  position: absolute;
+  transform: translateY(-50%);
+  z-index: 0;
+    right: 116%;
+    top: 85%;
+}
+/* Section Title */
+.projects-title {
+  margin-bottom: 2rem;
+}
+
+.projects-title h2 {
+  font-size: 1.8rem;
+  color: #abb2bf;
+}
+
+.projects-title h2 span {
+  color: #c778dd;
+}
+
+/* Projects Container */
+.projects-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+/* Project Card */
+.project-card {
+  width: calc((100% - 3rem) / 3);
+  border: 1px solid #59616b;
+  transition: all 0.3s;
+}
+
+.project-card:hover {
+  border-color: #c778dd4a;
+}
+
+/* Project Category */
+.project-category {
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid #59616b;
+  font-size: 0.9rem;
+  color: #abb2bf;
+}
+
+/* Project Content */
+.project-content {
+  padding: 1.2rem;
+}
+
+.project-content h3 {
+  color: #e0e0e0;
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.project-content p {
+  color: #abb2bf;
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 1.2rem;
+}
+
+/* Project Link */
+.project-link {
+  display: inline-block;
+  text-decoration: none;
+  color: #e0e0e0;
+  border: 1px solid #c778dd;
+  padding: 0.6rem 1rem;
+  font-size: 0.95rem;
+  transition: 0.3s ease;
+}
+
+.project-link:hover {
+  background: #c778dd5f;
+}
